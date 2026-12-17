@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded',()=>{document.querySelectorAll('form[data-validate]').forEach(form=>form.addEventListener('submit',e=>{if(!form.checkValidity()){e.preventDefault();form.reportValidity();}}));});
